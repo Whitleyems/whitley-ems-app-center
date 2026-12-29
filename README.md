@@ -12,9 +12,9 @@ After GitHub Pages is enabled and the deployment workflow completes, the site wi
 
 Scan or print this code to open the employee app center:
 
-![QR code for the Whitley County EMS Employee App Center](assets/app-center-qr.svg)
+![QR code for the Whitley County EMS Employee App Center](assets/app-center-qr.png)
 
-The SVG is also available as [`assets/app-center-qr.svg`](assets/app-center-qr.svg).
+Print-ready SVG: [`assets/app-center-qr.svg`](assets/app-center-qr.svg).
 
 ## Publish
 
