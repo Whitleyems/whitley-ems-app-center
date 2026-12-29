@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10213d">
+  <meta name="description" content="Download the required mobile apps for Whitley County EMS employees.">
+  <title>Whitley County EMS | Employee App Center</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #10213d;
+      --navy-soft: #1d355b;
+      --red: #bd2938;
+      --ink: #17243a;
+      --muted: #627087;
+      --line: #e2e8f0;
+      --wash: #f3f6fa;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: var(--wash); color: var(--ink); }
+    a { color: inherit; }
+    .topbar { height: 7px; background: var(--red); }
+    .page { width: min(100% - 32px, 620px); margin: 32px auto; }
+    .card { overflow: hidden; background: #fff; border: 1px solid #e8edf4; border-radius: 22px; box-shadow: 0 16px 48px #10213d12; }
+    header { position: relative; padding: 32px 28px 30px; color: #fff; background: var(--navy); }
+    header::after { position: absolute; right: -40px; bottom: -75px; width: 220px; height: 220px; border: 1px solid #ffffff16; border-radius: 50%; content: ""; }
+    .brand { position: relative; z-index: 1; display: flex; align-items: center; gap: 14px; }
+    .brand-mark { display: grid; width: 48px; height: 48px; flex: 0 0 48px; place-items: center; border: 1px solid #ffffff40; border-radius: 15px; background: #ffffff10; color: #fff; font-size: 15px; font-weight: 850; letter-spacing: -.05em; }
+    .brand-name { margin: 0; font-size: clamp(17px, 4vw, 21px); font-weight: 800; letter-spacing: .045em; }
+    .brand-subtitle { margin: 5px 0 0; color: #c9d4e5; font-size: 13px; }
+    .intro { position: relative; z-index: 1; margin: 28px 0 0; }
+    .eyebrow { margin: 0 0 8px; color: #f4a8ae; font-size: 11px; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+    h2 { margin: 0; font-size: clamp(24px, 6vw, 30px); letter-spacing: -.035em; }
+    .intro p:last-child { max-width: 430px; margin: 9px 0 0; color: #d3ddeb; font-size: 14px; line-height: 1.55; }
+    main { padding: 26px 28px 28px; }
+    .platform-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .platform-heading h3, .apps-heading h3 { margin: 0; font-size: 16px; }
+    .platform-hint { color: var(--muted); font-size: 12px; }
+    .platforms { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0 25px; padding: 5px; border: 1px solid var(--line); border-radius: 14px; background: #f7f9fc; }
+    .platform { min-height: 46px; border: 0; border-radius: 10px; background: transparent; color: #536178; cursor: pointer; font: inherit; font-size: 14px; font-weight: 700; }
+    .platform[aria-pressed="true"] { background: var(--navy); color: white; box-shadow: 0 2px 6px #10213d26; }
+    .platform:focus-visible, .download:focus-visible { outline: 3px solid #e58b93; outline-offset: 3px; }
+    .apps-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+    .required { color: var(--muted); font-size: 12px; }
+    .app-list { display: grid; }
+    .app-row { display: flex; min-height: 67px; align-items: center; justify-content: space-between; gap: 14px; border-bottom: 1px solid var(--line); }
+    .app-row:last-child { border-bottom: 0; }
+    .app-name { font-size: 14px; font-weight: 700; }
+    .download { display: inline-flex; min-width: 108px; min-height: 40px; align-items: center; justify-content: center; gap: 7px; padding: 0 12px; border: 1px solid #e5a5aa; border-radius: 10px; background: #fff7f7; color: #9c1e2b; font-size: 12px; font-weight: 800; letter-spacing: .035em; text-decoration: none; transition: background .15s ease, transform .15s ease; }
+    .download:hover { transform: translateY(-1px); background: #ffeded; }
+    .download svg { width: 15px; height: 15px; }
+    .note { margin: 18px 0 0; padding: 13px 14px; border: 1px solid #e8edf4; border-radius: 12px; background: #f8fafc; color: #526179; font-size: 12px; line-height: 1.5; }
+    footer { display: flex; justify-content: space-between; gap: 12px; padding: 17px 28px; border-top: 1px solid var(--line); color: #68758a; font-size: 11px; }
+    footer strong { color: var(--navy); letter-spacing: .08em; }
+    @media (max-width: 480px) {
+      .page { width: min(100% - 20px, 620px); margin: 10px auto; }
+      .card { border-radius: 17px; }
+      header { padding: 25px 20px 24px; }
+      main { padding: 21px 20px 22px; }
+      footer { padding-right: 20px; padding-left: 20px; }
+      .platform-hint { max-width: 135px; text-align: right; }
+    }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <div class="topbar" aria-hidden="true"></div>
+  <div class="page">
+    <div class="card">
+      <header>
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">WC<br>EMS</div>
+          <div>
+            <p class="brand-name">WHITLEY COUNTY EMS</p>
+            <p class="brand-subtitle">Employee resources</p>
+          </div>
+        </div>
+        <div class="intro">
+          <p class="eyebrow">Employee app center</p>
+          <h2>Get your work apps</h2>
+          <p>Choose your phone, then tap an app to open its official store page.</p>
+        </div>
+      </header>
+      <main>
+        <div class="platform-heading">
+          <h3>Choose your phone</h3>
+          <span class="platform-hint">Links open in the app store</span>
+        </div>
+        <div class="platforms" role="group" aria-label="Choose your phone platform">
+          <button class="platform" id="ios" type="button" aria-pressed="false">iPhone</button>
+          <button class="platform" id="android" type="button" aria-pressed="false">Android</button>
+        </div>
+        <div class="apps-heading">
+          <h3>Required apps</h3>
+          <span class="required">7 apps</span>
+        </div>
+        <div class="app-list">
+          <div class="app-row"><span class="app-name">Handtevy</span><a class="download" data-android="https://play.google.com/store/apps/details?id=com.oi.handtevy" data-ios="https://apps.apple.com/us/app/handtevy-mobile/id1038174793" href="https://apps.apple.com/us/app/handtevy-mobile/id1038174793" target="_blank" rel="noopener noreferrer" aria-label="Download Handtevy for iPhone"><span>DOWNLOAD</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+          <div class="app-row"><span class="app-name">EMTeam</span><a class="download" data-android="https://play.google.com/store/apps/details?id=com.solvedhealthcare" data-ios="https://apps.apple.com/us/app/emteam/id6504187145" href="https://apps.apple.com/us/app/emteam/id6504187145" target="_blank" rel="noopener noreferrer" aria-label="Download EMTeam for iPhone"><span>DOWNLOAD</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+          <div class="app-row"><span class="app-name">Paycor</span><a class="download" data-android="https://play.google.com/store/apps/details?id=com.paycor.perform" data-ios="https://apps.apple.com/us/app/paycor-mobile/id555322549" href="https://apps.apple.com/us/app/paycor-mobile/id555322549" target="_blank" rel="noopener noreferrer" aria-label="Download Paycor for iPhone"><span>DOWNLOAD</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+          <div class="app-row"><span class="app-name">iOps360</span><a class="download" data-android="https://play.google.com/store/apps/details?id=com.bradgoodmansolutions.bgscomm" data-ios="https://apps.apple.com/us/app/iops360/id1415378959" href="https://apps.apple.com/us/app/iops360/id1415378959" target="_blank" rel="noopener noreferrer" aria-label="Download iOps360 for iPhone"><span>DOWNLOAD</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+          <div class="app-row"><span class="app-name">Active911 / ActiveAlert</span><a class="download" data-android="https://play.google.com/store/apps/details?id=com.active911.app" data-ios="https://apps.apple.com/us/app/activealert/id525979138" href="https://apps.apple.com/us/app/activealert/id525979138" target="_blank" rel="noopener noreferrer" aria-label="Download ActiveAlert for iPhone"><span>DOWNLOAD</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+          <div class="app-row"><span class="app-name">GroupMe</span><a class="download" data-android="https://play.google.com/store/apps/details?id=com.groupme.android" data-ios="https://apps.apple.com/us/app/groupme/id392796698" href="https://apps.apple.com/us/app/groupme/id392796698" target="_blank" rel="noopener noreferrer" aria-label="Download GroupMe for iPhone"><span>DOWNLOAD</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+          <div class="app-row"><span class="app-name">Zoom Workplace</span><a class="download" data-android="https://play.google.com/store/apps/details?id=us.zoom.videomeetings" data-ios="https://apps.apple.com/us/app/zoom-workplace/id546505307" href="https://apps.apple.com/us/app/zoom-workplace/id546505307" target="_blank" rel="noopener noreferrer" aria-label="Download Zoom Workplace for iPhone"><span>DOWNLOAD</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+        </div>
+        <p class="note">If an app asks for sign-in or an invitation, use your Whitley County EMS employee account or contact your supervisor.</p>
+      </main>
+      <footer><span>WHITLEY COUNTY EMS</span><strong>EMPLOYEE RESOURCES</strong></footer>
+    </div>
+  </div>
+  <script>
+    const platformButtons = {
+      ios: document.getElementById('ios'),
+      android: document.getElementById('android')
+    };
+
+    function setPlatform(platform) {
+      Object.entries(platformButtons).forEach(([name, button]) => {
+        button.setAttribute('aria-pressed', String(name === platform));
+      });
+
+      document.querySelectorAll('.download').forEach((link) => {
+        const label = link.closest('.app-row').querySelector('.app-name').textContent.trim();
+        link.href = link.dataset[platform];
+        link.setAttribute('aria-label', `Download ${label} for ${platform === 'ios' ? 'iPhone' : 'Android'}`);
+      });
+    }
+
+    Object.entries(platformButtons).forEach(([platform, button]) => {
+      button.addEventListener('click', () => setPlatform(platform));
+    });
+
+    const preferredPlatform = /Android/i.test(navigator.userAgent) ? 'android' : 'ios';
+    setPlatform(preferredPlatform);
+  </script>
+</body>
+</html>
