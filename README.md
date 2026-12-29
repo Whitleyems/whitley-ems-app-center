@@ -4,11 +4,17 @@ Mobile-friendly app download page for Whitley County EMS employees. The phone se
 
 ## Website
 
-Once the GitHub Pages workflow finishes deploying, the site is available at:
+After GitHub Pages is enabled and the deployment workflow completes, the site will be available at:
 
 **https://whitleyems.github.io/whitley-ems-app-center/**
 
-That URL can be encoded in a QR code for printed onboarding materials or station signage. The site itself is designed to work well when opened from a phone camera.
+## QR code
+
+Scan or print this code to open the employee app center:
+
+![QR code for the Whitley County EMS Employee App Center](assets/app-center-qr.svg)
+
+The SVG is also available as [`assets/app-center-qr.svg`](assets/app-center-qr.svg).
 
 ## Publish
 

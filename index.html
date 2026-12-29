@@ -11,7 +11,7 @@
       color-scheme: light;
       --navy: #10213d;
       --navy-soft: #1d355b;
-      --red: #bd2938;
+      --blue: #2b66ad;
       --ink: #17243a;
       --muted: #627087;
       --line: #e2e8f0;
@@ -21,17 +21,17 @@
     * { box-sizing: border-box; }
     body { margin: 0; min-height: 100vh; background: var(--wash); color: var(--ink); }
     a { color: inherit; }
-    .topbar { height: 7px; background: var(--red); }
+    .topbar { height: 7px; background: var(--blue); }
     .page { width: min(100% - 32px, 620px); margin: 32px auto; }
     .card { overflow: hidden; background: #fff; border: 1px solid #e8edf4; border-radius: 22px; box-shadow: 0 16px 48px #10213d12; }
     header { position: relative; padding: 32px 28px 30px; color: #fff; background: var(--navy); }
     header::after { position: absolute; right: -40px; bottom: -75px; width: 220px; height: 220px; border: 1px solid #ffffff16; border-radius: 50%; content: ""; }
     .brand { position: relative; z-index: 1; display: flex; align-items: center; gap: 14px; }
-    .brand-mark { display: grid; width: 48px; height: 48px; flex: 0 0 48px; place-items: center; border: 1px solid #ffffff40; border-radius: 15px; background: #ffffff10; color: #fff; font-size: 15px; font-weight: 850; letter-spacing: -.05em; }
+    .brand-mark { width: 62px; height: 62px; flex: 0 0 62px; padding: 3px; border: 1px solid #ffffff40; border-radius: 12px; background: #fff; object-fit: contain; }
     .brand-name { margin: 0; font-size: clamp(17px, 4vw, 21px); font-weight: 800; letter-spacing: .045em; }
     .brand-subtitle { margin: 5px 0 0; color: #c9d4e5; font-size: 13px; }
     .intro { position: relative; z-index: 1; margin: 28px 0 0; }
-    .eyebrow { margin: 0 0 8px; color: #f4a8ae; font-size: 11px; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+    .eyebrow { margin: 0 0 8px; color: #a9ccff; font-size: 11px; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
     h2 { margin: 0; font-size: clamp(24px, 6vw, 30px); letter-spacing: -.035em; }
     .intro p:last-child { max-width: 430px; margin: 9px 0 0; color: #d3ddeb; font-size: 14px; line-height: 1.55; }
     main { padding: 26px 28px 28px; }
@@ -41,15 +41,15 @@
     .platforms { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0 25px; padding: 5px; border: 1px solid var(--line); border-radius: 14px; background: #f7f9fc; }
     .platform { min-height: 46px; border: 0; border-radius: 10px; background: transparent; color: #536178; cursor: pointer; font: inherit; font-size: 14px; font-weight: 700; }
     .platform[aria-pressed="true"] { background: var(--navy); color: white; box-shadow: 0 2px 6px #10213d26; }
-    .platform:focus-visible, .download:focus-visible { outline: 3px solid #e58b93; outline-offset: 3px; }
+    .platform:focus-visible, .download:focus-visible { outline: 3px solid #78a8e8; outline-offset: 3px; }
     .apps-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
     .required { color: var(--muted); font-size: 12px; }
     .app-list { display: grid; }
     .app-row { display: flex; min-height: 67px; align-items: center; justify-content: space-between; gap: 14px; border-bottom: 1px solid var(--line); }
     .app-row:last-child { border-bottom: 0; }
     .app-name { font-size: 14px; font-weight: 700; }
-    .download { display: inline-flex; min-width: 108px; min-height: 40px; align-items: center; justify-content: center; gap: 7px; padding: 0 12px; border: 1px solid #e5a5aa; border-radius: 10px; background: #fff7f7; color: #9c1e2b; font-size: 12px; font-weight: 800; letter-spacing: .035em; text-decoration: none; transition: background .15s ease, transform .15s ease; }
-    .download:hover { transform: translateY(-1px); background: #ffeded; }
+    .download { display: inline-flex; min-width: 108px; min-height: 40px; align-items: center; justify-content: center; gap: 7px; padding: 0 12px; border: 1px solid #aac5e9; border-radius: 10px; background: #f0f6ff; color: #174c8c; font-size: 12px; font-weight: 800; letter-spacing: .035em; text-decoration: none; transition: background .15s ease, transform .15s ease; }
+    .download:hover { transform: translateY(-1px); background: #e1edff; }
     .download svg { width: 15px; height: 15px; }
     .note { margin: 18px 0 0; padding: 13px 14px; border: 1px solid #e8edf4; border-radius: 12px; background: #f8fafc; color: #526179; font-size: 12px; line-height: 1.5; }
     footer { display: flex; justify-content: space-between; gap: 12px; padding: 17px 28px; border-top: 1px solid var(--line); color: #68758a; font-size: 11px; }
@@ -71,7 +71,7 @@
     <div class="card">
       <header>
         <div class="brand">
-          <div class="brand-mark" aria-hidden="true">WC<br>EMS</div>
+          <img class="brand-mark" src="./assets/whitley-ems-patch.png" alt="Whitley County EMS department patch">
           <div>
             <p class="brand-name">WHITLEY COUNTY EMS</p>
             <p class="brand-subtitle">Employee resources</p>
